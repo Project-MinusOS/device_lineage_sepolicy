@@ -1,4 +1,6 @@
 recovery_only(`
+typeattribute recovery unconstrained_vsock_violators;
+
 userdebug_or_eng(`
 permissive recovery;
 ')
